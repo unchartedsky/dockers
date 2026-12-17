@@ -72,6 +72,7 @@ Docker Hub 태그를 1~3페이지 조회하고 `php8.5` 계열만 매칭합니�
 - `.editorconfig`: LF, UTF-8, 최종 줄바꿈, Makefile은 탭 들여쓰기
 - README 배지는 활성 워크플로우와 맞춰 유지
 - `wordpress/prepare.sh`는 `set -euo pipefail`을 사용하므로 실패를 삼키는 변경을 넣지 말 것
+- `docs/solutions/`: 과거 문제 해결 기록(버그·베스트 프랙티스·워크플로우 패턴)을 카테고리 디렉터리 + YAML 프론트매터(module·tags·problem_type)로 모아 둔 지식 저장소. 구현이나 디버깅 전 참고
 
 ## 변경 가이드라인
 
